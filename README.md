@@ -3,7 +3,7 @@
 Website estático, responsivo e em português, preparado para publicação no GitHub Pages.
 
 ## Conteúdo
-- `index.html` — estrutura e conteúdo
+- `index.html` — <img src="fotografia.jpg">
 - `style.css` — identidade visual e layout responsivo
 - `script.js` — navegação móvel e ano automático
 - `assets/` — fotografias optimizadas fornecidas para o portfólio
